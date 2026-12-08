@@ -27,6 +27,16 @@ Write it. Run it. Share it. Engineer your documents to be reproducible, automate
 
 ### <span class="emoji">🌟</span> Flagship projects
 
+#### [**Quarto AGH slide deck**](https://github.com/habemus-python/quarto-agh-slides) enabling composing (and reproducing) a set of presentation slides in Python/RevealJS/citeproc from a single Jupyter notebook:
+
+<p align="center">
+    <a href="https://github.com/habemus-python/quarto-agh-slides"><img 
+        src="https://github.com/habemus-python/quarto-agh-slides/releases/download/tip/slides.gif" 
+        alt="slides converted to an animated gif"
+        width="75%"
+    /></a>
+</p>
+
 #### [**Quarto template for BEng/MSc/PhD theses**](https://github.com/habemus-python/quarto-reproducible-thesis) enabling composing (and reproducing) an entire thesis in Python/Markdown/LaTeX/BiblaTeX from a single Jupyter notebook:
 
 <p align="center">
@@ -34,16 +44,6 @@ Write it. Run it. Share it. Engineer your documents to be reproducible, automate
         src="https://github.com/habemus-python/quarto-reproducible-thesis/releases/download/tip/thesis.gif" 
         alt="pdf converted to an animated gif"
         width="50%"
-    /></a>
-</p>
-
-#### [**Quarto AGH slide deck**](https://github.com/habemus-python/quarto-agh-slides) enabling composing (and reproducing) a set of presentation slides in Python/RevealJS/citeproc from a single Jupyter notebook:
-
-<p align="center">
-    <a href="https://github.com/habemus-python/quarto-agh-slides"><img 
-        src="https://raw.githubusercontent.com/habemus-python/quarto-agh-slides/refs/heads/gif/slides.gif" 
-        alt="slides converted to an animated gif"
-        width="75%"
     /></a>
 </p>
 
